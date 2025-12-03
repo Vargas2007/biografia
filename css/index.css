@@ -1,0 +1,9 @@
+* {
+    box-sizing: border-box;
+    background-color: rgb(221, 175, 115);
+}
+
+h1 {color: red;
+background-color: black;
+}
+img {height: 200px;}

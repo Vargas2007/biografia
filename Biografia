@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biografia</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <h1>Juan Felipe Vargas Muñoz</h1>
+   <img src="img.jpeg" alt=""height="200px">
+   <p>Juan Felipe nacio el 17 de febrero del 2007, vive con su madre, padre y hermano siendo el mayor, estudio se graduo de la primaria y bachiller
+    su comida favorita es el ajiaco ya que es una sopa muy deliciosa y bastante rica de verdura y pollo, como tambien todo tipo de sopa, le gusta jugar basquetball
+tambien es apasionado en el dibujo y la ilustracion, queriendo tambien estudiar diseño grafico en el sena, logrando su tecnologo </p>
+   
+</body>
+</html> 

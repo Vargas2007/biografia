@@ -1,0 +1,12 @@
+*{
+    box-sizing: border-box;
+}
+body {
+    background-color: aqua;
+}
+header {background-color:#003785;}
+/*llamo la clase tono oscuro que comienza de header a footer*/
+nav {background-color: #1465bb;}
+section{background-color: #1465bb;}
+aside {background-color:#81c9fa; }
+footer {background-color: #b9ffff;}
